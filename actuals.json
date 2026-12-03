@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T00:30:42Z",
+  "generated": "2026-12-03T05:41:27Z",
   "activities": [
     {
       "date": "2026-05-18",
@@ -183,6 +183,14 @@
     }
   ],
   "unmatched": [
+    {
+      "date": "2026-12-02",
+      "sport": "run",
+      "duration_sec": 890,
+      "distance_m": 2440,
+      "pace": "9:47/mi",
+      "note": "Outside plan date range"
+    },
     {
       "date": "2026-11-25",
       "sport": "run",
